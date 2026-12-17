@@ -1,4 +1,4 @@
-composio-core>=0.7.0
+composio-core>=0.7.22
 composio-openai>=0.7.0
 python-dotenv>=1.0.0
 rich>=13.0.0
